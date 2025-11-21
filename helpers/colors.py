@@ -1,0 +1,16 @@
+from enum import Enum
+class Color(Enum):
+    BROWN = "\033[38;5;94m"
+    RED = "\033[31m"
+    GREEN = "\033[32m"
+    BLUE = "\033[34m"
+    YELLOW = "\033[33m"
+    PURPLE = "\033[35m"
+    CYAN = "\033[36m"
+    WHITE = "\033[97m"
+    BLACK = "\033[30m"
+    GRAY = "\033[90m"
+    ORANGE = "\033[38;5;208m"
+    PINK = "\033[38;5;205m"
+    VIOLET = "\033[38;5;177m"
+RESET = "\033[0m"
